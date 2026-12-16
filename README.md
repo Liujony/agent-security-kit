@@ -206,6 +206,11 @@ what an agent does with its tools, and whether what it says can be verified.
 - **RAG citation checking, live demo:** <https://demo.starlightness.tech> — upload a PDF, ask a
   question, and watch every citation get validated against the pages actually retrieved.
 - **Portfolio and writing:** <https://me.starlightness.tech>
+- **Technical notes:** <https://notes.starlightness.tech>
 - **Contact:** yinaaaliu@outlook.com
+
+This kit is a reference implementation. Running the audit against your own agent — probe adapted
+to your endpoint, a written findings report, a retest after the fixes — is work I take on; the
+portfolio has the case studies. Issues and PRs welcome.
 
 MIT licensed.
